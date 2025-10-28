@@ -1,0 +1,261 @@
+/* ========== MOBILE RESPONSIVO ========== */
+@media (max-width: 768px) {
+
+    #sidebar {
+        display: none;
+    }
+
+    #sidebar.open-sidebar {
+        width: 180px;
+    }
+
+    #sidebar_content {
+        padding: 8px;
+    }
+
+    .item-description {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        margin-left: 0;
+        padding: 20px 10px;
+        text-align: center;
+    }
+
+    .about-content img {
+        max-width: 90%;
+    }
+
+    .carousell {
+        margin-left: 0;
+        max-width: 95%;
+        height: 300px;
+    }
+
+    .carousell-item img {
+        height: 300px;
+    }
+
+    .imoveis {
+        margin-left: 0;
+        padding: 0 20px;
+    }
+
+    .historia {
+        margin-left: 0;
+        max-width: 100%;
+        padding: 40px 20px;
+    }
+
+    .historia-item {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .container-rodape {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 40px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .toggle-container {
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contato,
+    .mapa {
+        width: 100%;
+    }
+
+    .mapa iframe {
+        height: 250px;
+    }
+
+    .header-logo img {
+        width: 140px;
+    }
+
+    .services-content h2 {
+        font-size: 28px;
+    }
+
+    .about-description h2 {
+        font-size: 28px;
+    }
+
+    .modal-content {
+        width: 95%;
+    }
+
+    .carousell-prev,
+    .carousell-next {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .btn-whatsapp {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .main-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .carousel {
+        gap: 6px;
+    }
+
+    .carousel img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .hero {
+        padding: 10px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .apresentacao {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* ========== RESPONSIVO ENTRE 820px E 1200px (2 cards por linha) ========== */
+@media screen and (max-width: 1200px) and (min-width: 820px) {
+
+    /* Sidebar */
+    #sidebar {
+        width: 72px;
+    }
+
+    #sidebar.open-sidebar {
+        width: 180px;
+    }
+
+    /* Layout principal */
+    main,
+    .about-content,
+    .carousell,
+    .historia,
+    .container-rodape,
+    .footer-container,
+    .toggle-container {
+        margin-left: 100px;
+        flex-direction: column;
+    }
+
+    .carousell {
+        max-width: 90%;
+        height: 450px;
+    }
+
+    .carousell-item img {
+        height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about-description h2,
+    .services-content h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .main-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .carousel img {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* Cards em 2 colunas */
+    main {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: calc(50% - 40px);
+        /* Dois cards por linha com espaçamento */
+        max-width: 500px;
+    }
+
+    /* História responsiva */
+    .historia-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .historia-texto,
+    .historia-imagem {
+        flex: 1 1 100%;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .formulario-contato,
+    .mapa {
+        flex: 1 1 100%;
+    }
+
+    .mapa iframe {
+        height: 300px;
+    }
+
+    .container-rodape {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 40px;
+    }
+
+    .marca-rodape,
+    .info-contato {
+        text-align: center;
+    }
+}

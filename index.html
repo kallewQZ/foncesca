@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="src/css/styles.css">
+  <link rel="stylesheet" href="src/css/responsivos.css">
+  <title>Sidebar</title>
+</head>
+
+<body>
+  <!-- PRIMEIRA PARTE -->
+  <!-- sidebar -->
+  <nav id="sidebar">
+
+    <div id="sidebar_content">
+      <div id="user">
+        <img src="./src/images/logo_ale-removebg-preview.png" id="user_avatar" alt="Avatar">
+
+        <p id="user_infos">
+          <span class="item-description">
+            FonsecasPromise
+          </span>
+          <span class="item-description">
+            Imobiliária
+          </span>
+        </p>
+      </div>
+
+      <ul id="side_items">
+        <li class="side-item active">
+          <a href="#">
+            <i class="fa-solid fa-chart-line"></i>
+            <span class="item-description">
+              Dashboard
+            </span>
+          </a>
+        </li>
+
+        <li class="side-item">
+          <a href="#">
+            <i class="fa-solid fa-user"></i>
+            <span class="item-description">
+              Imóveis
+            </span>
+          </a>
+        </li>
+
+        <li class="side-item">
+          <a href="#services">
+            <i class="fa-solid fa-bell"></i>
+            <span class="item-description">
+              Arrendametos
+            </span>
+          </a>
+        </li>
+
+        <li class="side-item">
+          <a href="#about">
+            <i class="fa-solid fa-box"></i>
+            <span class="item-description">
+              Quem Somos
+            </span>
+          </a>
+        </li>
+
+        <li class="side-item">
+          <a href="#painel">
+            <i class="fa-solid fa-image"></i>
+            <span class="item-description">
+              Imagens
+            </span>
+          </a>
+        </li>
+
+        <li class="side-item">
+          <a href="#historia">
+            <i class="fa-solid fa-gear"></i>
+            <span class="item-description">
+              História?
+            </span>
+          </a>
+        </li>
+      </ul>
+
+      <button id="open_btn">
+        <i id="open_btn_icon" class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+
+
+    <div id="logout">
+      <button id="logout_btn">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span class="item-description">
+          Logout
+        </span>
+      </button>
+    </div>
+
+  </nav>
+
+  <!-- HEADER-HOME -->
+  <header class="bg-home">
+
+    <section class="hero container" data-aos="fade-up" data-aos-delay="400">
+      <div class="header-logo">
+        <img src="./src/images/logo ale.jpg" alt="Logo">
+      </div>
+      <h1>Conectamos você ao lar dos seus sonhos, com condições que cabem no seu bolso.</h1>
+      <h1>Não espere mais!</h1>
+      <p>Horário de funcionamento: 09:00 ás 19:00</p>
+      <a href="https://api.whatsapp.com/send?phone=5511000000000&text=Quero%20fazer%20um%20agendamento%20hoje!"
+        class="button-contact" target="_blank">
+        Agendar horário
+      </a>
+    </section>
+
+  </header>
+
+  <!-- SEGUNDA PARTE / MAIN -->
+  <main>
+
+    <!-- QUEM SOMOS -->
+    <section class="about" id="about">
+
+      <div class="container about-content">
+        <div data-aos="zoom-in" data-aos-delay="100">
+          <img src="./src/images/teste5.jpg" alt="Imagem sobre a barbearia" />
+        </div>
+
+        <div class="about-description" data-aos="zoom-out-left" data-aos-delay="250">
+          <h2>Quem somos!?</h2>
+          <p>Olá; somos a solução dos seu problemas.</p>
+          <p>Oferecemos o seu novo começo. Cada detalhe foi pensado para que você viva o sonho de um
+            lar perfeito. Espaços amplos, acabamentos de qualidade e otimas localizações buscando
+            equilíbrio
+            entre
+            tranquilidade e praticidade. </p>
+          <p>Seu sonho é nossa missão!</p>
+          <p>Horário de funcionamento: <strong>09:00</strong> ás <strong>19:00</strong></p>
+        </div>
+
+        <!-- ICONS REDES-SOCIAIS -->
+        <div class="header-icons" data-aos="fade-down">
+          <a href="#">
+            <i class="fa-brands fa-instagram fa-2x"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-facebook fa-2x"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-tiktok fa-2x"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ARRENDAMENTOS -->
+    <section class="services" id="services">
+
+      <div class="services-content container">
+        <h2>Arrendametos</h2>
+        <p></p>
+      </div>
+
+      <!-- CONTENIER CARDS -->
+      <section class="imoveis">
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CARD 1 -->
+        <div class="card">
+          <div class="teste">
+            <img class="main-image zoomable" src="./src/images/teste 4.jpg" alt="Imagem principal"
+              onclick="openModalFromCard(this)" />
+
+          </div>
+          <!-- IMG SUPENSA-->
+          <div class="carousel">
+            <img src="./src/images/1.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/5.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/6.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/2.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/3.jpg" onclick="openModalFromCard(this)" />
+            <img src="./src/images/4.jpg" onclick="openModalFromCard(this)" />
+          </div>
+          <!-- INFO INICIAL -->
+          <div class="description">
+            <!-- B-1 HORIZONTAL-->
+            <div class="dp">
+
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q152 0 263.5 98T876-538q-20-10-41.5-15.5T790-560q-19-73-68.5-130T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h240q11 0 20.5 5.5T595-459q-17 27-26 57t-9 62q0 63 32.5 117T659-122q-41 20-86 31t-93 11Zm-40-82v-78q-33 0-56.5-23.5T360-320v-40L168-552q-3 18-5.5 36t-2.5 36q0 121 79.5 212T440-162Zm340 82q-7 0-12-4t-7-10q-11-35-31-65t-43-59q-21-26-34-57t-13-65q0-58 41-99t99-41q58 0 99 41t41 99q0 34-13.5 64.5T873-218q-23 29-43 59t-31 65q-2 6-7 10t-12 4Zm0-113q10-17 22-31.5t23-29.5q14-19 24.5-40.5T860-340q0-33-23.5-56.5T780-420q-33 0-56.5 23.5T700-340q0 24 10.5 45.5T735-254q12 15 23.5 29.5T780-193Zm0-97q-21 0-35.5-14.5T730-340q0-21 14.5-35.5T780-390q21 0 35.5 14.5T830-340q0 21-14.5 35.5T780-290Z" />
+                </svg>
+                <p>Póvoa de varzim</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M180-120q-25 0-42.5-17.5T120-180v-76l160-142v278H180Zm140 0v-160h320v160H320Zm360 0v-328L509-600l121-107 190 169q10 9 15 20.5t5 24.5v313q0 25-17.5 42.5T780-120H680ZM120-310v-183q0-13 5-25t15-20l300-266q8-8 18.5-11.5T480-819q11 0 21.5 3.5T520-804l80 71-480 423Z" />
+                  </svg>
+                  <p>10m²</p>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- B-2 HORIZONTAL-->
+            <div class="dp">
+              <div class="p1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                  fill="#EA33F7">
+                  <path
+                    d="m746-584 30-30-76-74v-112h-40v128l86 88ZM178-720h225-225Zm62 280h-80 376-296ZM160-80q-17 0-28.5-11.5T120-120v-82q-20-21-30-46.5T80-300v-380q0-89 82.5-124.5T451-840q-13 18-22.5 38T412-761q-102 2-157.5 12T178-720h225q-3 20-3 40t3 40H160v120h291q17 24 38 44.5t47 35.5H160v120q0 33 23.5 56.5T240-240h320q33 0 56.5-23.5T640-320v-83q20 3 40 3t40-3v103q0 26-10 51.5T680-202v82q0 17-11.5 28.5T640-80h-40q-17 0-28.5-11.5T560-120v-40H240v40q0 17-11.5 28.5T200-80h-40Zm520-400q-83 0-141.5-58.5T480-680q0-82 58-141t142-59q83 0 141.5 58.5T880-680q0 83-58.5 141.5T680-480ZM260-280q25 0 42.5-17.5T320-340q0-25-17.5-42.5T260-400q-25 0-42.5 17.5T200-340q0 25 17.5 42.5T260-280Zm280 0q25 0 42.5-17.5T600-340q0-25-17.5-42.5T540-400q-25 0-42.5 17.5T480-340q0 25 17.5 42.5T540-280Z" />
+                </svg>
+                <p>Metro ------- 8m</p>
+              </div>
+
+              <div class="p2">
+                <div class="p1">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#EA33F7">
+                    <path
+                      d="M600-120q-118 0-210-67T260-360H120v-80h122q-2-11-2-20v-40q0-9 2-20H120v-80h140q38-106 130-173t210-67q69 0 130.5 24T840-748l-70 70q-35-29-78.5-45.5T600-740q-75 0-136.5 38.5T370-600h230v80H344q-2 11-3 20t-1 20q0 11 1 20t3 20h256v80H370q32 63 93.5 101.5T600-220q48 0 92.5-16.5T770-282l70 70q-48 44-109.5 68T600-120Z" />
+                  </svg>
+                  <p>550 €</p>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="btn-whatsapp" onclick="window.open('https://wa.me/559193909250', '_blank')">Saiba
+            Mais</button>
+
+          <!-- DESCRIÇÃO INDIVIDUAL ESCONDIDA -->
+          <div class="apresentacao escondida">
+
+            <h3>Destaques do Imóvel</h3>
+            <ul>
+              <li><strong>Área Total:</strong> 250m²</li>
+              <li><strong>Área Construída:</strong> 180m²</li>
+              <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+              <li><strong>Banheiros:</strong> 4</li>
+              <li><strong>Cozinha:</strong> Planejada</li>
+              <li><strong>Garagem:</strong> 2 carros</li>
+              <li><strong>Quintal:</strong> com churrasqueira</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </section>
+
+    </section>
+
+
+    <!-- MODAL DE IMAGEM -->
+    <div id="imageModal" class="modal">
+      <div class="modal-content">
+        <button class="close-btn" onclick="closeModal()">×</button>
+
+        <!-- Imagem principal ampliada -->
+        <img id="modalMainImage" src="" alt="Imagem Ampliada" />
+
+        <!-- Miniaturas -->
+        <div id="modalThumbs" class="modal-thumbs"></div>
+
+        <!-- Apresentação descritiva PADRÃO -->
+        <div class="apresentacao">
+          <h3>Destaques do Imóvel</h3>
+          <ul>
+            <li><strong>Área Total:</strong> 250m²</li>
+            <li><strong>Área Construída:</strong> 180m²</li>
+            <li><strong>Quartos:</strong> 3 suítes com varanda</li>
+            <li><strong>Banheiros:</strong> 4 (incluindo lavabo)</li>
+            <li><strong>Cozinha:</strong> Planejada com ilha central</li>
+            <li><strong>Sala:</strong> 2 ambientes com pé direito duplo</li>
+            <li><strong>Garagem:</strong> Para 4 carros</li>
+            <li><strong>Quintal:</strong> Espaçoso com área gourmet e piscina</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- BOTÃO MOSTRAR MAIS-->
+  <div class="toggle-container">
+    <button id="toggleButton">Mostrar mais</button>
+  </div>
+  <!-- PAINEL -->
+  <div class="painel" id="painel">
+
+    <div class="carousell">
+      <div class="carousell-track">
+        <div class="carousell-item">
+          <img src="./src/images/teste 2.jpg" alt="Imagem 1">
+        </div>
+        <div class="carousell-item">
+          <img src="./src/images/teste 1.jpg" alt="Imagem 2">
+        </div>
+        <div class="carousell-item">
+          <img src="./src/images/teste5.jpg" alt="Imagem 3">
+        </div>
+        <div class="carousell-item">
+          <img src="./src/images/teste6.jpg" alt="Imagem 4">
+        </div>
+
+      </div>
+
+      <button class="carousell-prev">◄</button>
+      <button class="carousell-next">►</button>
+    </div>
+  </div>
+
+  <!-- HISTÓRIA-->
+  <section class="historia" id="historia">
+    <h2>Nossa História</h2>
+
+    <!-- Parte 1 -->
+    <div class="historia-item">
+      <div class="historia-texto">
+        <h3>Fonseca'sPromise</h3>
+        <p>Fundada com o propósito de oferecer soluções modernas e confiáveis, a Fonseca'sPromise nasceu do
+          sonho de transformar projetos em realidades sólidas, com foco na excelência e compromisso com os
+          clientes.</p>
+      </div>
+      <div class="historia-imagem">
+        <img src="./src/images/teste 3.jpg" alt="Foto da empresa">
+      </div>
+    </div>
+
+    <!-- Parte 2 -->
+    <div class="historia-item">
+
+      <div class="historia-imagem">
+        <img src="./src/images/teste 1.jpg" alt="Experiência">
+      </div>
+
+      <div class="historia-texto">
+        <h3>Mais de 10 anos de experiência</h3>
+        <p>Com mais de uma década de atuação no mercado, a empresa acumula projetos bem-sucedidos em diversas
+          áreas, sempre guiada por inovação, técnica e confiança.</p>
+      </div>
+
+    </div>
+
+    <!-- Parte 3 -->
+    <div class="historia-item">
+      <div class="historia-texto">
+        <h3>Formação sólida e capacitada</h3>
+        <p>Nossa equipe é formada por profissionais altamente capacitados e certificados, que passaram por
+          universidades e centros técnicos reconhecidos no país.</p>
+      </div>
+      <div class="historia-imagem">
+        <img src="./src/images/teste 2.jpg" alt="Formação">
+      </div>
+    </div>
+
+    <!-- Parte 4 -->
+    <div class="historia-item">
+      <div class="historia-texto">
+        <h3>Localização estratégica</h3>
+        <p>Atualmente estamos localizados em Campo Grande - MS, em um ponto estratégico que nos permite atender
+          clientes em toda a região Centro-Oeste com agilidade e eficiência.</p>
+      </div>
+      <div class="historia-imagem">
+        <img src="./src/images/teste 4.jpg" alt="Localização">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <!-- CONTÊINER FOOTER -->
+    <div class="footer-container">
+      <!-- Formulário -->
+      <section id="contato" class="formulario-contato">
+        <h2>Entre em Contato</h2>
+        <form id="formContato" action="https://formspree.io/f/xpwlgdae" method="POST">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone" name="telefone" required placeholder="(xx) xxxx-xxxx" />
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="message" rows="4" required placeholder="Escreva sua mensagem aqui"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+        <div id="msgConfirmacao"></div>
+      </section>
+
+      <!-- Mapa -->
+      <div class="mapa">
+        <h2>Localização</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7476.4115143508725!2d-54.58602051703828!3d-20.45674056051272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9486e8954ac0b10d%3A0x7149aba0cb5688b8!2sShopping%20Campo%20Grande!5e0!3m2!1sen!2sbr!4v1688840244482!5m2!1sen!2sbr"
+          loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FOOTER FINAL -->
+  <footer class="rodape-msms">
+    <div class="container-rodape">
+      <div class="marca-rodape">
+        <h2>Contato</h2>
+        <p>Conectando você com qualidade e confiança.</p>
+      </div>
+
+      <div class="info-contato">
+        <p><strong>Email:</strong> contato@msmsdigital.com</p>
+        <p><strong>WhatsApp:</strong> (11) 91234-5678</p>
+        <p><strong>Instagram:</strong> @msmsdigital</p>
+        <p><strong>Facebook:</strong> facebook.com/msmsdigital</p>
+      </div>
+    </div>
+
+    <div class="direitos-autorais">
+      © 2025 MSMS Digital. Todos os direitos reservados.
+    </div>
+  </footer>
+
+
+  <!-- Button Whatsapp SUPENSO -->
+  <div class="tooltip-whatsapp">
+    <a href="https://wa.me/SEUNUMERO" target="_blank" id="botaoWhatsapp">
+      <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+    </a>
+    <span class="tooltip-text">Agende seu horário</span>
+  </div>
+
+  <script src="src/javascript/script.js"></script>
+</body>
+
+</html>
